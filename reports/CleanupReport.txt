@@ -1,0 +1,31 @@
+========================================
+     SMART FILE ORGANIZER - CLEANUP REPORT
+========================================
+
+Scanned Folder : sample_data
+Total Files    : 10
+Duplicates     : 2
+Storage Saved  : 48.88 KB
+
+---- Storage by Category ----
+  Archives    14.65 KB
+  Documents   207.00 B
+  Images      97.66 KB
+  Videos      488.28 KB
+
+---- Largest Files ----
+  video_clip.mp4                          292.97 KB
+  movie.mp4                               195.31 KB
+  image2_copy.jpg                         48.83 KB
+  image1.jpg                              48.83 KB
+  archive.zip                             14.65 KB
+
+---- Duplicate Groups ----
+  Group 1:
+    - sample_data/Resume (1).pdf (50.00 B)
+    - sample_data/Resume.pdf (50.00 B)
+  Group 2:
+    - sample_data/image2_copy.jpg (48.83 KB)
+    - sample_data/image1.jpg (48.83 KB)
+
+========================================
